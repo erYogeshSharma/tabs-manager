@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="button.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="text-center">Login</h2>
+      <br />
+      <form class="loginForm">
+        <div class="input-group">
+          <label for="name" class="label">Username</label>
+          <input type="text" id="name" class="input" />
+          <span class="error-message"></span>
+        </div>
+        <br />
+        <div class="input-group">
+          <label for="code" class="label">Password</label>
+          <input type="password" id="code" class="input" />
+          <span class="error-message"></span>
+        </div>
+        <div class="input-group">
+          <input type="checkbox" id="isSignUp" name="isSignUp" />
+          <label for="isSignUp">Register</label>
+        </div>
+        <br />
+        <button class="button" type="submit">Login</button>
+      </form>
+    </div>
+    <script src="options.js"></script>
+  </body>
+</html>

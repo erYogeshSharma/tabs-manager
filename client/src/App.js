@@ -1,0 +1,31 @@
+import { Routes, Route } from "react-router-dom";
+import { CssBaseline, ThemeProvider } from "@mui/material";
+import { ColorModeContext, useMode } from "./theme";
+import Home from "./views/Home/home";
+import Auth from "./views/Auth/Auth";
+import Header from "./components/Header/Header";
+import UserDetails from "./views/UserDetails/UserDetails";
+
+function App() {
+  const [theme, colorMode] = useMode();
+
+  return (
+    <ColorModeContext.Provider value={colorMode}>
+      <ThemeProvider theme={theme}>
+        <CssBaseline />
+        <div className="app">
+          <main className="content">
+            <Header />
+            <Routes>
+              <Route path="/home" element={<Home />} />
+              <Route path="/user/:id" element={<UserDetails />} />
+              <Route path="/" element={<Auth />} />
+            </Routes>
+          </main>
+        </div>
+      </ThemeProvider>
+    </ColorModeContext.Provider>
+  );
+}
+
+export default App;
